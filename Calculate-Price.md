@@ -11,9 +11,9 @@ client_id|**string**<br>required|Your client ID
 secret_id|**string**<br>required|Your secret ID
 order_name|**string**<br>required|Order name
 pack_from_text|**string**<br>required| Address of pick-up location
-transport_id|**integer**<br>required|See all available Transport types list 
+transport_id|**integer**<br>required|See all available Transport types list in [Dictionary Definitions](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
 item_value|**integer**<br>required|Estimated cost of your package
-pack_size_id|**integer**<br>required	|See all available Package size status list
+pack_size_id|**integer**<br>required	|See all available Package size status list in [Dictionary Definitions](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
 taken_asap	|**integer**<br>optional	|If 0 is provided then schedule_date should be provided 
 schedule_date	|**string**<br>optional|	Should be provided on if "taken_asap" = 0
 email	|**string**<br>optional	|Email of user. Will give information about is user registered or not
@@ -22,7 +22,7 @@ routes	|**array**<br>required	|
 routes.route_to_text	|**string**<br>required	|Address of drop-off location
 routes.route_desc	|**string**<br>optional	|Description of drop-off location
 routes.route_rec_name|**string**<br>optional|	The name of receiver on drop off address (can be empty but in Order Creation process should be provided)
-routes.route_rec_phone	|**string**<br>optional	|Lat of current drop off location (can be empty but in Order Creation process should be provided)
+routes.route_rec_phone	|**string**<br>optional	|Receiver phone number(can be empty but in Order Creation process should be provided)
 
 ### Sample Request:  
 ```
