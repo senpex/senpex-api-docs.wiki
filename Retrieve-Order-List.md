@@ -9,10 +9,12 @@ client_id|**string** required|Your client ID
 secret_id|**string** required|Your secret ID
 
 ### Sample Request:                                                    
-> {  
-> "client_id":"YOUR_CLIENT_ID",  
-> "secret_id":"YOUR_SECRET_ID"  
-> }  
+```
+ {  
+ "client_id":"YOUR_CLIENT_ID",  
+ "secret_id":"YOUR_SECRET_ID"  
+ }  
+```
 
 
 ### Sample Response:
