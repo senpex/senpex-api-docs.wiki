@@ -9,11 +9,13 @@ Key|Datatype|Description
 |:--|:--|:--
 client_id|string<br>required|Your client ID
 secret_id|string<br>required|Your secret ID
+order_name|string<br>required|Order name
+pack_from_text|string<br>required| Address of pick-up location
 transport_id|integer<br>required|See all available Transport types list 
 item_value|integer<br>required|Estimated cost of your package
 pack_size_id|integer<br>required	|See all available Package size status list
-taken_asap	|integer<br>optional	|If 1 is provided then schedule_date should be provided 
-schedule_date	|string<br>optional|	Should be provided on if "taken_asap" = 1
+taken_asap	|integer<br>optional	|If 0 is provided then schedule_date should be provided 
+schedule_date	|string<br>optional|	Should be provided on if "taken_asap" = 0
 email	|string<br>optional	|Email of user. Will give information about is user registered or not
 show_one_price	|integer<br>required|	1 or 0 (1 = only one price , 0 = both prices) : Will show only Scheduled delivery price if schedule_date is provided , otherwise it will show Urgent Delivery price
 routes	|array<br>required	|
@@ -25,26 +27,80 @@ routes.route_rec_phone	|string<br>optional	|Lat of current drop off location (ca
 ### Sample Request:  
 ```
 {  
-      "client_id":"YOUR_CLIENT_ID",  
-      "secret_id":"YOUR_SECRET_ID",  
+      "client_id":"YOUR_CLIENT_ID",
+      "secret_id":"YOUR_SECRET_ID",
+      "order_name":"My Order",  
+      "pack_from_text": "Santa Clara, CA, USA",  
       "transport_id":1,  
-      "item_value":200,
+      "item_value":200,  
       "pack_size_id":1,     
-      "taken_asap":1  
-      "schedule_date":"06/01/2020 11:55",  
-      "promo_code":"",  
-      "order_name":"Some box",  
+      "taken_asap":0,    
+      "schedule_date":"06/01/2020 11:55",       
       "email":"user@gmail.com",  
       "show_one_price":1,  
       "routes":[  
          {      
-                "route_to_text": "Address of drop off location",  
+                "route_to_text": "San Jose, CA, USA",  
                 "routes.route_desc":"Description of drop off location",  
-                "routes.route_rec_name": "Mr. User",  
-                "routes.route_rec_phone":"123456789"  
+                "routes.route_rec_name": "John Albert",  
+                "routes.route_rec_phone":"1650000000"  
            }  
       ]  
 
    }                
 
 ```
+
+### Sample Response
+```
+{
+    "code": "0",
+    "inserted_id": -1,
+    "is_user_registered": false,
+    "diff_in_minutes": 6808.7,
+    "details": [
+        {
+            "api_token": "7b57052f7d1e022978cc5fec43deb922",
+            "order_price": 21.71,
+            "original_order_price": "21.71",
+            "tariff_name": "Scheduled delivery",
+            "tariff_desc": "Scheduled delivery",
+            "order_discount": null,
+            "tariff_id": "2",
+            "promo_code_info": null,
+            "company_id": "50015",
+            "tariff_duration_mins": "50000000",
+            "distance_miles": 7.49,
+            "distance_time_seconds": 1021,
+            "schedule_date": "2020-06-01 11:55:00",
+            "item_value": "200",
+            "pack_size_id": "1",
+            "transport_id": "1",
+            "pack_from_lat": 37.3541079,
+            "pack_from_lng": -121.9552356,
+            "pack_from_text": "Santa Clara, CA, USA",
+            "order_name": "My 2nd Order",
+            "order_desc": "",
+            "routes": "[{\"route_to_text\":\"San Jose, CA, USA\",\"routes.route_desc\":\"Description of drop off location\",\"routes.route_rec_name\":\"John Albert\",\"routes.route_rec_phone\":\"1650000000\",\"route_to_lat\":37.3382082,\"route_to_lng\":-121.8863286,\"route_distance\":7.49,\"route_distance_time\":1021}]",
+            "token_hash": "bcef25eefe1a3636ba3fc544c937dfd4",
+            "routes_json": [
+                {
+                    "route_to_text": "San Jose, CA, USA",
+                    "routes.route_desc": "Description of drop off location",
+                    "routes.route_rec_name": "John Albert",
+                    "routes.route_rec_phone": "1650000000",
+                    "route_to_lat": 37.3382082,
+                    "route_to_lng": -121.8863286,
+                    "route_distance": 7.49,
+                    "route_distance_time": 1021
+                }
+            ],
+            "tariff_duration_hours": 833333,
+            "tariff_duration_days": 34722,
+            "expire_mins": 60
+        }
+    ]
+}
+```
+
+
