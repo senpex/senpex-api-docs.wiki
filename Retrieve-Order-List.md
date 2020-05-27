@@ -39,7 +39,7 @@ last_pack_to_lng | Longitude of last drop-off address
 last_pack_to_text | The address of last drop_off location
 last_receiver_name | The name of receiver on last last drop-off address
 last_receiver_phone_number | The phone number of receiver on last drop-off address
-conn_client_name | The source of order creation. The list of types of order creation can be found in [Dictionary Definitions](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+conn_client_name | Its the [Order Creation Source](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
 pack_status | The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions) ID 
 order_status_text | The Order Status text
 courier_name | The name of courier if already assigned
