@@ -14,15 +14,15 @@ pack_from_text|**string**<br>required| Address of pick-up location
 transport_id|**integer**<br>required|See all available Transport types list in [Dictionary Definitions](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
 item_value|**integer**<br>required|Estimated cost of your package
 pack_size_id|**integer**<br>required	|See all available Package size status list in [Dictionary Definitions](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
-taken_asap	|**integer**<br>optional	|If 0 is provided then schedule_date should be provided 
+taken_asap	|**integer**<br>optional	|If package has to be delivered urgently, value should be 1 else it is considered as a scheduled delivery and "schedule_date" parameter should also be provided 
 schedule_date	|**string**<br>optional|	Should be provided on if "taken_asap" = 0
-email	|**string**<br>optional	|Email of user. Will give information about is user registered or not
-show_one_price	|**integer**<br>required|	1 or 0 (1 = only one price , 0 = both prices) : Will show only Scheduled delivery price if schedule_date is provided , otherwise it will show Urgent Delivery price
+email	|**string**<br>optional	|Email of user. Will give information about user if its a registered user or not
+show_one_price	|**integer**<br>required|	1 or 0 (1 = only one price , 0 = both prices), Will show only Scheduled delivery price if schedule_date is provided , otherwise it will show Urgent Delivery price
 routes	|**array**<br>required	|
 routes.route_to_text	|**string**<br>required	|Address of drop-off location
 routes.route_desc	|**string**<br>optional	|Description of drop-off location
-routes.route_rec_name|**string**<br>optional|	The name of receiver on drop off address (can be empty but in Order Creation process should be provided)
-routes.route_rec_phone	|**string**<br>optional	|Receiver phone number(can be empty but in Order Creation process should be provided)
+routes.route_rec_name|**string**<br>optional|	The name of Receiver at the drop-off address (can be empty, but in Order Creation process it is required.)
+routes.route_rec_phone	|**string**<br>optional	|Receiver phone number(can be empty but in Order Creation process it is required.)
 
 ### Sample Request:  
 ```
