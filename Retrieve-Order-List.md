@@ -1,6 +1,6 @@
 ### POST: BASE_URL/get_order_list
 
-Allows to browse all previously created orders
+This request returns list of all previously created orders.
 
 ### Request Parameters:
 Key|Datatype|Description
@@ -15,6 +15,41 @@ secret_id|**string** required|Your secret ID
  "secret_id":"YOUR_SECRET_ID"  
  }  
 ```
+
+### Response Parameters:
+Key|Description
+|:--|:--|
+id |The order id
+order_name| The name of order
+pack_size_id | Size of package
+pack_transport_id | Selected transport id
+pack_from_lat |Latitude of pick-up address
+pack_from_lng |Longitude of pick-up address
+pack_from_text | The pick-up address
+taken_asap |1 is for Urgent deliver, 0 for Scheduled deliver
+schedule_date |  Scheduled date of Order
+distance_miles |Distance between pick-up and drop_off address
+distance_time_seconds | Time in seconds between pick-up and drop_off address
+pack_map_img |The link to google map image
+pack_price | The amount of order
+rest_api_vers | Version of API that created order
+route_count | The count of drop-off addresses
+last_pack_to_lat | Latitude of last drop-off address
+last_pack_to_lng | Longitude of last drop-off address
+last_pack_to_text | The address of last drop_off location
+last_receiver_name | The name of receiver on last last drop-off address
+last_receiver_phone_number | The phone number of receiver on last drop-off address
+conn_client_name | The source of order creation. The list of types of order creation can be found in [Dictionary Definitions](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+pack_status | The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions) ID 
+order_status_text | The Order Status text
+courier_name | The name of courier if already assigned
+courier_surname | The surname of courier if already assigned
+courier_cell | The phone number of courier if already assigned
+sender_name | The name of order owner
+sender_surname | The surname of order owner
+sender_cell | The phone number of order owner
+sender_email | The email of order owner
+sender_user_id | The ID of order owner
 
 
 ### Sample Response:
