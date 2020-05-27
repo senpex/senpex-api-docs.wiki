@@ -11,7 +11,7 @@ client_id|string<br>required|Your client ID
 secret_id|string<br>required|Your secret ID
 transport_id|integer<br>required|See all available Transport types list 
 item_value|integer<br>required|Estimated cost of your package
-pack_size_id|integer<br>required	|See all aviilable Package size status list
+pack_size_id|integer<br>required	|See all available Package size status list
 taken_asap	|integer<br>optional	|If 1 is provided then schedule_date should be provided 
 schedule_date	|string<br>optional|	Should be provided on if "taken_asap" = 1
 email	|string<br>optional	|Email of user. Will give information about is user registered or not
@@ -30,33 +30,21 @@ routes.route_rec_phone	|string<br>optional	|Lat of current drop off location (ca
       "transport_id":1,  
       "item_value":200,
       "pack_size_id":1,     
-      "promo_code":"",
-      "order_name":"Some box",
-      "schedule_date":"03/18/2019 11:55",
-      
-      
-
-      "pack_from_text": "Santa Clara, CA, USA",
-      "distance": "5.34",
-            "distance_time": "625.00",
-      "pack_from_lng": -122.4194155,
-        "pack_from_lat": 37.7749295,
-      
-
+      "taken_asap":1  
+      "schedule_date":"06/01/2020 11:55",  
+      "promo_code":"",  
+      "order_name":"Some box",  
+      "email":"user@gmail.com",  
+      "show_one_price":1,  
       "routes":[  
          {      
-                "route_distance": 6.23,
-                "route_distance_time": 853,
-                "route_to_text": "2315 Canoas Garden Ave, San Jose, CA 95125, USA",
-                "route_to_lat": 37.3291964,
-                "route_to_lng": -121.9664467,
-                "route_rec_name": "",
-                "route_rec_phone": "",
-                "route_rec_address": ""
-      
-         }
-      ]
-      
+                "route_to_text": "Address of drop off location",  
+                "routes.route_desc":"Description of drop off location",  
+                "routes.route_rec_name": "Mr. User",  
+                "routes.route_rec_phone":"123456789"  
+           }  
+      ]  
+
    }                
 
 ```
