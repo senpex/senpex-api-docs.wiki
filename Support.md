@@ -1,0 +1,2 @@
+For help regarding accessing the Senpex API, feel free to call **+1(669) 777-5733**. You can also email us by _**contact@senpex.com**_.
+If during your interaction with our API you receive server error, it implies that we have hit an unexpected spike in API access traffic and would usually be operational within the next 5 minutes. If the problem persists, or you receive any other forms of errors, please let us know.
