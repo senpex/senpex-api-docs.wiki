@@ -19,6 +19,14 @@ secret_id|**string**<br> required|Your secret ID
 }
 ```  
 
+### Response Parameters:
+
+Key|Datatype|Description
+|:--|:--|:--
+code|**string**|It is always 0 for successful cancellation requests.
+inserted_id|**integer**|It is always -1 for successful cancellation requests.
+details|**array**|Empty array for successful cancellation requests
+
 ### Sample Response:
 ```
 {  
@@ -27,3 +35,5 @@ secret_id|**string**<br> required|Your secret ID
      "details": []  
 }
 ```
+
+The different error messages for this request can be found on [Errors](https://github.com/senpex/senpex-api-docs/wiki/Errors) page. 
