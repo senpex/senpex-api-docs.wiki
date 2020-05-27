@@ -6,7 +6,7 @@ Allows to get the details about specific, previously created order by providing 
 
 Key|Datatype|Description
 |:--|:--|:--|
-order_id|**string** required|Unique ID of the specific order
+order_id|**integer** required|Unique ID of the specific order
 client_id|**string** required|Your client ID
 secret_id|**string** required|Your secret ID
 include_images|**integer** optional|Return images if value="1" Do not return images if value="0" By default response doesn't contain images|
