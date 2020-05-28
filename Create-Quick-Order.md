@@ -62,10 +62,10 @@ tip_amount|**integer** optional|By default it is 0
 ```
 
 ### Response Parameters:
-Key|Description
-|:-|:-------------------------------------------------------------------------------------------------------|
-inserted_id | The newly created order id
-details | The details of order
+Key|Datatype|Description
+|:-|:--|:-------------------------------------------------------------------------------------------------------|
+inserted_id |**integer**| The newly created order id
+details | **object**|The details of order
 
 ### Sample Response:
 ```
