@@ -19,6 +19,22 @@ secret_id|**string** <br> required|Your secret ID
  }  
 ```
 
+### Response Parameters:
+
+Key|Datatype
+|:--|:--|
+code|It is always 0 when the request is successful
+data|Courier data
+pack_status | The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+courier_name | Name of assigned courier
+courier_surname | Surname of assigned courier
+courier_phone_number | Phone number of assigned courier
+last_lng | The langitude of the courier location
+last_lat | The latitude of the courier location
+last_timezone | Timezone of courier
+last_location_date | The date that courier has been in this location (UTC TIME)
+last_seen_date | The date of last courier APP usage (UTC TIME)
+
 
 ### Sample Response:
 ```
