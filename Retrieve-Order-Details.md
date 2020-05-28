@@ -28,61 +28,61 @@ include_routes|**integer** optional|Include routes if value="1" Do not return ro
 
 ### Response Parameters: 
 
-Key|Description
-|:--|:--|
-code| It is always 0 for successful retrieve response
-data|Order data
-id |The order id
-order_name| The name of order
-pack_size_id | Size of package
-pack_transport_id | Selected transport id
-pack_from_lat |Latitude of pick-up address
-pack_from_lng |Longitude of pick-up address
-pack_from_text | The pick-up address
-taken_asap |1 is for Urgent deliver, 0 for Scheduled delivery
-schedule_date |  Scheduled date of Order
-distance_miles |Distance between pick-up and drop_off address
-distance_time_seconds | Time in seconds between pick-up and drop_off address
-pack_map_img |The link to google map image
-pack_price | The price of the order
-rest_api_vers | Version of API that created order
-route_count | The count of drop-off addresses
-last_pack_to_lat | Latitude of last drop-off address
-last_pack_to_lng | Longitude of last drop-off address
-last_pack_to_text | The address of last drop_off location
-last_receiver_name | The name of receiver on last last drop-off address
-last_receiver_phone_number | The phone number of receiver on last drop-off address
-conn_client_name | The [Order Creation Source](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
-pack_status | The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions) ID 
-order_status_text | The Order Status text
-courier_name | The name of courier if already assigned
-courier_surname | The surname of courier if already assigned
-courier_cell | The phone number of courier if already assigned
-sender_surname | The surname of order owner
-sender_cell | The phone number of order owner
-sender_email | The email of order owner
-sender_user_id | The ID of order owner
-status_sender| The Order Status text
-order_images| List of order images
-order_images.pack_img | The link to original image uploaded by sender / courier
-order_images.inserted_date | The datetime when image was uploaded
-order_images.img_type | 1 = uploaded by sender , 2 uploaded by courier
-order_images.pack_img_status | The status of order on which image has been uploaded
-history|List of operations on that order
-history.operation_name | The name of operation
-history.operation_date | The datetime of operation
-history.pack_status | The status of order
-routes| List of routes 
-routes.route_to_text | The address of drop-off address
-routes.route_to_lat | The Latitude of drop-off address
-routes.route_to_lng | The Longitude of drop-off address
-routes.route_status | The [Route Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
-routes.route_delivery_date | Datetime when the order was delivered
-rec_phone| Receivers phone number
-rec_name| Receivers name
-route_delivery_date|Receivers order receipt date
-route_distance|Route distance
-route_distance_time|Route time to reach from pick-up to this drop-off  
+Key|Datatype|Description
+|:--|:--|:--|
+code| **string**|It is always 0 for successful retrieve response
+data|object|Order data
+id | **string**| The order id
+order_name | **string**| The name of order
+pack_size_id |**string**| Size of package
+pack_transport_id |**string**| Selected transport id
+pack_from_lat |**string**|Latitude of pick-up address
+pack_from_lng |**string**|Longitude of pick-up address
+pack_from_text |**string**| The pick-up address
+taken_asap |**string**|1 is for Urgent deliver, 0 for Scheduled delivery
+schedule_date |**string**|  Scheduled date of Order
+distance_miles |**string**|Distance between pick-up and drop_off address
+distance_time_seconds |**string**| Time in seconds between pick-up and drop_off address
+pack_map_img |**string**|The link to google map image
+pack_price |**string**| The price of the order
+rest_api_vers |**string**| Version of API that created order
+route_count |**string**| The count of drop-off addresses
+last_pack_to_lat |**string**| Latitude of last drop-off address
+last_pack_to_lng |**string**| Longitude of last drop-off address
+last_pack_to_text |**string**| The address of last drop_off location
+last_receiver_name |**string**| The name of receiver on last last drop-off address
+last_receiver_phone_number |**string**| The phone number of receiver on last drop-off address
+conn_client_name |**string**| The [Order Creation Source](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+pack_status | **string**|The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions) ID 
+order_status_text |**string**| The Order Status text
+courier_name |**string**| The name of courier if already assigned
+courier_surname |**string**| The surname of courier if already assigned
+courier_cell |**string**| The phone number of courier if already assigned
+sender_surname |**string**| The surname of order owner
+sender_cell |**string**| The phone number of order owner
+sender_email |**string**| The email of order owner
+sender_user_id |**string**| The ID of order owner
+status_sender|**string**| The Order Status text
+order_images|**array**| List of order images
+order_images.pack_img |**string**| The link to original image uploaded by sender / courier
+order_images.inserted_date |**string**| The datetime when image was uploaded
+order_images.img_type | **string**|1 = uploaded by sender , 2 uploaded by courier
+order_images.pack_img_status |**string**| The status of order on which image has been uploaded
+history|**array**|List of operations on that order
+history.operation_name |**string**| The name of operation
+history.operation_date |**string**| The datetime of operation
+history.pack_status |**string**| The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+routes|**array**| List of routes 
+routes.route_to_text |**string**| The address of drop-off address
+routes.route_to_lat | **string**| The Latitude of drop-off address
+routes.route_to_lng |**string**| The Longitude of drop-off address
+routes.route_status |**string**| The [Route Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+routes.route_delivery_date | **string**| Datetime when the order was delivered
+rec_phone| **string**| Receivers phone number
+rec_name| **string**|Receivers name
+route_delivery_date|**string**|Receivers order receipt date
+route_distance|**string**|Route distance
+route_distance_time|**string**|Route time to reach from pick-up to this drop-off  
 
 If "include_images", "include_history" and "include_routes" are not provided in the request, the response will not have "order_images", "history" and "routes"
 
@@ -133,7 +133,19 @@ If "include_images", "include_history" and "include_routes" are not provided in 
             "snpx_instant_not": "1",
             "instant_not_url": "",
             "company_metadata": null,
-            "order_images": [],
+            "order_images": [  
+                   {  
+                    "id": "64994",  
+                    "pack_id": "36232",  
+                    "user_id": "5405",  
+                    "pack_img": "89C0B14C-FE13-48F0-9610-0BBB8AE2CCB32020052801430.png",  
+                    "inserted_date": "2020-05-28 01:43:25",  
+                    "img_type": "1",  
+                    "is_default": "0",  
+                    "pack_img_status": "0",  
+                    "route_id": null  
+                    }   
+                   ],  
             "history": [
                 {
                     "operation_name": "Package paid",
@@ -141,7 +153,25 @@ If "include_images", "include_history" and "include_routes" are not provided in 
                     "pack_status": "10"
                 }
             ],
-            "pack_bidders": [],
+            "pack_bidders": [
+                        {
+                           "pack_id": "36232",  
+                           "bidder_id": "5333",  
+                           "bid_date": "2020-05-28 01:41:37",  
+                           "accept_status": "10",  
+                           "accepted_date": "2020-05-28 01:41:37",  
+                           "bid_text": "",  
+                           "reason_type": null,  
+                           "reason_id": null,  
+                           "reason_text": null,  
+                           "courier_name": "Jacky",
+                           "courier_surname": "Spence",
+                           "courier_cell": "1234567896",
+                           "courier_email": "couriermail@gmail.com",
+                           "accept_status_text": "Accepted",
+                           "reason_template_text": null
+                        }
+                      ],
             "routes": [
                 {
                     "route_to_text": "000 Saratoga Ave, Santa Clara, CA 90000, USA",
