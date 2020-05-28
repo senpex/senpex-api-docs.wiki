@@ -17,10 +17,10 @@ surname|**string** optional|Surname of user (should be provided if user never sc
 phone_number|**string** optional|Phone number of user (should be provided if user never scheduled a delivery with this system
 routes.route_rec_name|**string** optional|The name of receiver (should be provided if not provided on "get_price" service)
 routes.route_rec_phone|**string** optional|The phone number of receiver (should be provided if not provided on "get_price" service)
-snpx_user_email|**integer** optional|1 = will send an email with password to user if this email does not exist in the system 0 = will not send email|
-snpx_order_email|**integer** optional|1 = will send email about orders 0 = will not send email|
-snpx_order_not|**integer** optional|1 = will send push notifications to a user if "device_id" will be provided 0 = will not send notifications|
-search_courier|**integer** optional|1 = start searching for a courier just after creating a package 0 = will not search for courier until "update_order_nots" will not be requested|
+snpx_user_email|**integer** optional|1 = will send an email with password to user if this email does not exist in the system, 0 = will not send email|
+snpx_order_email|**integer** optional|1 = will send email about orders, 0 = will not send email|
+snpx_order_not|**integer** optional|1 = will send push notifications to a user if "device_id" will be provided, 0 = will not send notifications|
+search_courier|**integer** optional|1 = start searching for a courier just after creating a package, 0 = will not search for courier until "update_order_nots" will not be requested|
 tip_amount|**integer** optional|By default it is 0
 
 ### Sample Request:  
@@ -38,6 +38,35 @@ tip_amount|**integer** optional|By default it is 0
      ]
  }
 ```
+### Sample Request with Optional parameters
+```
+ { 
+    "client_id":"YOUR_CLIENT_ID",   
+    "secret_id":"YOUR_SECRET_ID",  
+    "api_token":"h789d5e9b8521a21d0963147a34f9503",  
+    "email":"contact@snpx.com",  
+    "name":"Jack",  
+    "surname":"Brown",  
+    "phone_number":"1231231234",  
+     "routes":[  
+        {            
+           "rec_name":"Andreas John",
+           "rec_phone":"12324243"         
+        }
+     ],
+     "snpx_user_email":1,  
+     "snpx_order_email":1,    
+     "snpx_order_not":1,   
+     "search_courier":1  
+ }
+```
+
+### Response Parameters:
+Key|Description
+|:-|:-------------------------------------------------------------------------------------------------------|
+inserted_id | The newly created order id
+details | The details of order
+
 ### Sample Response:
 ```
 {  
