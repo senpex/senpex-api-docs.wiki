@@ -1,4 +1,4 @@
-### POST: BASE_URL/cancel_order
+### POST: BASE_URL/update_order_nots
 
 From the moment of order creation and until the delivery is done, clients receive the real-time notifications about the delivery status of their orders. Currently our system supports four options for sending notifications:
 
@@ -32,6 +32,17 @@ snpx_sms|**integer** optional|Enables sms notifications if value="1" Disables sm
     "snpx_sms":"1"  
  }  
 ```
+
+### Response Parameters:
+Key|Datatype|Description
+|:--|:--|:--
+code|	**string**|It is always 0 for successful cancellation requests.
+inserted_id|**string**| Inserted Id
+details|**object**|Notification object
+snpx_emails|**integer**|1 =enabled , 0 = disabled
+snpx_nots|**integer**|1 =enabled , 0 = disabled
+snpx_sms|**integer**|1 =enabled , 0 = disabled
+snpx_instant_not|**integer**|1 =enabled , 0 = disabled
 
 ### Sample Response:
 ```
