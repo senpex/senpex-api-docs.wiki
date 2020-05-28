@@ -30,7 +30,7 @@ start|**integer** optional|Returns the first 50 list of Orders from the number m
 Key|Datatype|Description
 |:--|:--|:--|
 code|**string**| It is always 0 for successful retrieve response
-data|array|List of all orders
+data|**array**|List of all orders
 id |**string**| The order id
 order_name| **string**|The name of order
 sender_name |**string**| The name of order owner
