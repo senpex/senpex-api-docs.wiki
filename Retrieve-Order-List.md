@@ -27,42 +27,42 @@ start|**integer** optional|Returns the first 50 list of Orders from the number m
 
 
 ### Response Parameters:
-Key|Description
-|:--|:--|
-code| It is always 0 for successful retrieve response
-data|List of all orders
-id |The order id
-order_name| The name of order
-sender_name | The name of order owner
-pack_size_id | Size of package
-pack_transport_id | Selected transport id
-pack_from_lat |Latitude of pick-up address
-pack_from_lng |Longitude of pick-up address
-pack_from_text | The pick-up address
-taken_asap |1 is for Urgent deliver, 0 for Scheduled delivery
-schedule_date |  Scheduled date of Order
-distance_miles |Distance between pick-up and drop_off address
-distance_time_seconds | Time in seconds between pick-up and drop_off address
-pack_map_img |The link to google map image
-pack_price | The price of the order
-rest_api_vers | Version of API that created order
-route_count | The count of drop-off addresses
-last_pack_to_lat | Latitude of last drop-off address
-last_pack_to_lng | Longitude of last drop-off address
-last_pack_to_text | The address of last drop_off location
-last_receiver_name | The name of receiver on last last drop-off address
-last_receiver_phone_number | The phone number of receiver on last drop-off address
-conn_client_name | The [Order Creation Source](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
-pack_status | The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions) ID 
-order_status_text | The Order Status text
-courier_name | The name of courier if already assigned
-courier_surname | The surname of courier if already assigned
-courier_cell | The phone number of courier if already assigned
-sender_surname | The surname of order owner
-sender_cell | The phone number of order owner
-sender_email | The email of order owner
-sender_user_id | The ID of order owner
-status_sender| The Order Status text
+Key|Datatype|Description
+|:--|:--|:--|
+code|**string**| It is always 0 for successful retrieve response
+data|array|List of all orders
+id |**string**| The order id
+order_name| **string**|The name of order
+sender_name |**string**| The name of order owner
+pack_size_id |**string**| Size of package
+pack_transport_id |**string**| Selected transport id
+pack_from_lat |**string**|Latitude of pick-up address
+pack_from_lng |**string**|Longitude of pick-up address
+pack_from_text |**string**| The pick-up address
+taken_asap |**string**|1 is for Urgent deliver, 0 for Scheduled delivery
+schedule_date |**string**|  Scheduled date of Order
+distance_miles |**string**|Distance between pick-up and drop_off address
+distance_time_seconds |**string**| Time in seconds between pick-up and drop_off address
+pack_map_img |**string**|The link to google map image
+pack_price |**string**| The price of the order
+rest_api_vers |**string**| Version of API that created order
+route_count |**string**| The count of drop-off addresses
+last_pack_to_lat |**string**| Latitude of last drop-off address
+last_pack_to_lng |**string**| Longitude of last drop-off address
+last_pack_to_text |**string**| The address of last drop_off location
+last_receiver_name |**string**| The name of receiver on last last drop-off address
+last_receiver_phone_number |**string**| The phone number of receiver on last drop-off address
+conn_client_name |**string**| The [Order Creation Source](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+pack_status |**string**| The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions) ID 
+order_status_text |**string**| The Order Status text
+courier_name |**string**| The name of courier if already assigned
+courier_surname |**string**| The surname of courier if already assigned
+courier_cell |**string**| The phone number of courier if already assigned
+sender_surname |**string**| The surname of order owner
+sender_cell |**string**| The phone number of order owner
+sender_email |**string**| The email of order owner
+sender_user_id |**string**| The ID of order owner
+status_sender|**string**| The Order Status text
 
 ### Sample Response:
 ```
