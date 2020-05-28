@@ -55,12 +55,12 @@ routes.route_rec_phone	|**string**<br>optional	|Receiver phone number(can be emp
 Key|Datatype|Description
 |:--|:--|:--
 api_token |**string**| This token will be used for making payment in create_quick_order service
-order_price |**string**| Calculated order amount for given parameters
+order_price |**double**| Calculated order amount for given parameters
 original_order_price | **string**|Calculated order amount without discount
 tariff_name |**string**| The name of Tariff plan
-order_discount | **string**|Discount amount that has been used for promo code
+order_discount | **double**|Discount amount that has been used for promo code
 tariff_duration_mins |**string**| The maximum time (in minutes) for using this tariff plan .
-expire_mins |**string**|The expire time of this token (in minutes) .
+expire_mins |**integer**|The expire time of this token (in minutes) .
 
 ### Sample Response
 ```
