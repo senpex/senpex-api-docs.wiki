@@ -56,7 +56,7 @@ Key|Datatype|Description
 |:--|:--|:--
 code|**string**|It is 0 for successful request execution
 is_user_registered|**boolean**| Returns true for a registered user
-diff_in_minutes|**integer**|
+diff_in_minutes|**integer**| Difference in minutes
 api_token |**string**| This token will be used for making payment in create_quick_order service
 order_price |**float**| Calculated order amount for given parameters
 original_order_price | **string**|Calculated order amount without discount
@@ -64,7 +64,7 @@ tariff_name |**string**| The name of Tariff plan
 order_discount | **float**|Discount amount that has been used for promo code
 tariff_id|**string**|Id of the tariff plan
 promo_code_info|**string**|Promotion code if applied
-company_id|**string**| 
+company_id|**string**| Id of company
 tariff_duration_mins |**string**| The maximum time (in minutes) for using this tariff plan .
 distance_miles|**float**| The distance in mile from the pick-up to drop-off
 distance_time_seconds|**float**| Time in seconds for covering the distance
