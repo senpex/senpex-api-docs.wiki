@@ -18,7 +18,7 @@ taken_asap	|**integer**<br>optional	|If package has to be delivered urgently, va
 schedule_date	|**string**<br>optional|	Should be provided on if "taken_asap" = 0
 email	|**string**<br>optional	|Email of user. Will give information about user if its a registered user or not
 show_one_price	|**integer**<br>required|	1 or 0 (1 = only one price , 0 = both prices), Will show only Scheduled delivery price if schedule_date is provided , otherwise it will show Urgent Delivery price
-promo_code|**string**| Promo code if available
+promo_code|**string** <br> optional| Promo code if available
 routes	|**array**<br>required	|
 routes.route_to_text	|**string**<br>required	|Address of drop-off location
 routes.route_desc	|**string**<br>optional	|Description of drop-off location
