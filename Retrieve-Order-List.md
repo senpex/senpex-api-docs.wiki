@@ -7,14 +7,24 @@ Key|Datatype|Description
 |:--|:--|:--|
 client_id|**string** required|Your client ID
 secret_id|**string** required|Your secret ID
+search_array|**array** optional| Filter order list based on order_id(p.id),order_name(send_name) or pickup address (pack_from_text)
+start|**integer** optional|Returns the first 50 list of Orders from the number mentioned here
 
 ### Sample Request:                                                    
 ```
  {  
  "client_id":"YOUR_CLIENT_ID",  
  "secret_id":"YOUR_SECRET_ID"  
+ "start":2,
+ "search_array":
+           [
+             {"name":"p.id","type":"equal","value":"12343"},  
+             {"name":"send_name","type":"equal","value":"Some box"},    
+             {"name":"pack_from_text","type":"equal","value":"Mountain View, CA 94040, USA"},  
+           ]  
  }  
 ```
+
 
 ### Response Parameters:
 Key|Description
