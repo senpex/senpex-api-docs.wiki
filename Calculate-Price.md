@@ -54,13 +54,36 @@ routes.route_rec_phone	|**string**<br>optional	|Receiver phone number(can be emp
 
 Key|Datatype|Description
 |:--|:--|:--
+code|**string**|It is 0 for successful request execution
+is_user_registered|**boolean**| Returns true for a registered user
+diff_in_minutes|**integer**|
 api_token |**string**| This token will be used for making payment in create_quick_order service
-order_price |**double**| Calculated order amount for given parameters
+order_price |**float**| Calculated order amount for given parameters
 original_order_price | **string**|Calculated order amount without discount
 tariff_name |**string**| The name of Tariff plan
-order_discount | **double**|Discount amount that has been used for promo code
+order_discount | **float**|Discount amount that has been used for promo code
+tariff_id|**string**|Id of the tariff plan
+promo_code_info|**string**|Promotion code if applied
+company_id|**string**| 
 tariff_duration_mins |**string**| The maximum time (in minutes) for using this tariff plan .
-expire_mins |**integer**|The expire time of this token (in minutes) .
+distance_miles|**float**| The distance in mile from the pick-up to drop-off
+distance_time_seconds|**float**| Time in seconds for covering the distance
+schedule_date|**string**| Date of the scheduled delivery
+pack_from_lat|**integer**|The latitude of the pick-up location
+pack_from_lng|**integer**|The longitude of the pick-up location
+routes|**string**| Route details in string format
+routes_json|**string**|Route details in json format
+routes.route_to_text |**string**| The address of drop-off address
+routes.route_desc|**string**| The route description, if it was passed in the request
+routes.route_rec_name|**string**| The receiver name, if it was passed in the request
+routes.route_rec_phone	|**string**| The receiver phone, if it was passed in the request
+routes.route_to_lat | **float**| The Latitude of drop-off address
+routes.route_to_lng |**float**| The Longitude of drop-off address
+route_distance|**float**| The distance of that route from pick-up to drop-off location
+route_distance_time|**float**| The time to cover the distance of the route from pick-up to drop-off location
+tariff_duration_hours|**float**|Total hours for the delivery 
+tariff_duration_days|**integer**| Total days for the delivery
+expire_mins |**integer**|The expiry time of the api token (in minutes) .
 
 ### Sample Response
 ```
@@ -90,7 +113,7 @@ expire_mins |**integer**|The expire time of this token (in minutes) .
             "pack_from_lat": 37.3541079,
             "pack_from_lng": -121.9552356,
             "pack_from_text": "Santa Clara, CA, USA",
-            "order_name": "My 2nd Order",
+            "order_name": "My Order",
             "order_desc": "",
             "routes": "[{\"route_to_text\":\"San Jose, CA, USA\",\"routes.route_desc\":\"Description of drop off location\",\"routes.route_rec_name\":\"John Albert\",\"routes.route_rec_phone\":\"1650000000\",\"route_to_lat\":37.3382082,\"route_to_lng\":-121.8863286,\"route_distance\":7.49,\"route_distance_time\":1021}]",
             "token_hash": "bcef25eefe1a3636ba3fc544c937dfd4",
