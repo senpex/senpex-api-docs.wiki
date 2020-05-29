@@ -13,7 +13,7 @@ order_name|**string**<br>required|Order name
 pack_from_text|**string**<br>required| Address of pick-up location
 transport_id|**integer**<br>required|See all available [Transport types](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Available-Transport-Types)
 item_value|**integer**<br>required|Estimated cost of your package
-pack_size_id|**integer**<br>required	|See all available [Package size status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Package-size-types)
+pack_size_id|**integer**<br>required	|See all available [Package size types](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Package-size-types)
 taken_asap	|**integer**<br>optional	|If package has to be delivered urgently, value should be 1 else it is considered as a scheduled delivery and "schedule_date" parameter should also be provided 
 schedule_date	|**string**<br>optional|	Should be provided on if "taken_asap" = 0
 email	|**string**<br>optional	|Email of user. Will give information about user if its a registered user or not
