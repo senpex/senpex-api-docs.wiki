@@ -52,8 +52,8 @@ last_pack_to_lng |**string**| Longitude of last drop-off address
 last_pack_to_text |**string**| The address of last drop_off location
 last_receiver_name |**string**| The name of receiver on last last drop-off address
 last_receiver_phone_number |**string**| The phone number of receiver on last drop-off address
-conn_client_name |**string**| The [Order Creation Source](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
-pack_status |**string**| The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions) ID 
+conn_client_name |**string**|[Order Creation Source](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Order-Creation-Source)
+pack_status |**string**|[Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Order-Status)
 order_status_text |**string**| The Order Status text
 courier_name |**string**| The name of courier if already assigned
 courier_surname |**string**| The surname of courier if already assigned
