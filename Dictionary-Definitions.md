@@ -1,3 +1,15 @@
+Different types of Dictionaries used in the API are as follows
+* [Transport Types](#Available-Transport-Types)
+* [Package size types](#Package-size-types)
+* [Order Status](#Order-Status)
+* [Route Status](#Route-Status)
+* [Courier package cancellation reasons](#Courier-package-cancellation-reasons)
+* [Order Sender report status](#Order-Sender-report-status)
+* [Order schedule status](#Order-schedule-status)
+* [Order creation source](#Order-creation-source)
+* [Courier work status](#Courier-work-status)
+* [INSTANT SNPX notification status](#INSTANT-SNPX-notification-status)
+
 ### Available Transport Types
 API supports five different types of transportation vehicle for delivering orders depending on the size of the order.
 
