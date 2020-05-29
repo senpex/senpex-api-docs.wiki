@@ -25,7 +25,7 @@ Key|Datatype|Description
 |:--|:--|:--|
 code|**string**|It is always 0 when the request is successful
 data|**object**|Courier data
-pack_status | **string** |The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions)
+pack_status | **string** |The [Order Status](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Order-Status)
 courier_name |**string**| Name of assigned courier
 courier_surname |**string** |Surname of assigned courier
 courier_phone_number | **string** |Phone number of assigned courier
