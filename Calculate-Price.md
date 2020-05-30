@@ -71,6 +71,8 @@ distance_miles|**float**| The distance in mile from the pick-up to drop-off
 distance_time_seconds|**float**| Time in seconds for covering the distance
 schedule_date|**string**| Date of the scheduled delivery
 item_value|**string**|Estimated cost of your package  
+pack_size_id|**string**|See all available [Package size types](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Package-size-types)
+transport_id|**string**|See all available [Transport types](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Available-Transport-Types)
 pack_from_lat|**integer**|The latitude of the pick-up location
 pack_from_lng|**integer**|The longitude of the pick-up location
 routes|**string**| Route details in string format
