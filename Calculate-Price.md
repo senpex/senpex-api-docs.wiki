@@ -70,6 +70,7 @@ tariff_duration_mins |**string**| The maximum time (in minutes) for using this t
 distance_miles|**float**| The distance in mile from the pick-up to drop-off
 distance_time_seconds|**float**| Time in seconds for covering the distance
 schedule_date|**string**| Date of the scheduled delivery
+item_value|**string**|Estimated cost of your package  
 pack_from_lat|**integer**|The latitude of the pick-up location
 pack_from_lng|**integer**|The longitude of the pick-up location
 routes|**string**| Route details in string format
@@ -85,6 +86,7 @@ route_distance_time|**float**| The time to cover the distance of the route from 
 tariff_duration_hours|**float**|Total hours for the delivery 
 tariff_duration_days|**integer**| Total days for the delivery
 expire_mins |**integer**|The expiry time of the api token (in minutes) .
+
 
 ### Sample Response
 ```
