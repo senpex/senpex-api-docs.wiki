@@ -15,6 +15,7 @@ email|**string** required|Email of user (will require for name,surname and phone
 name|**string** optional|Name of user (should be provided if user never scheduled a delivery with this system)
 surname|**string** optional|Surname of user (should be provided if user never scheduled a delivery with this system)
 phone_number|**string** optional|Phone number of user (should be provided if user never scheduled a delivery with this system
+routes|**array**|List of routes
 routes.route_rec_name|**string** optional|The name of receiver (should be provided if not provided on "get_price" service)
 routes.route_rec_phone|**string** optional|The phone number of receiver (should be provided if not provided on "get_price" service)
 snpx_user_email|**integer** optional|1 = will send an email with password to user if this email does not exist in the system, 0 = will not send email|
