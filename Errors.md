@@ -31,5 +31,5 @@ Code|Error|Meaning
 
 Code|Error|Meaning
 |:----|:----|:---
--50|Receiver name for 1 cannot be found|DataVarNotFound  
--50|Receiver phone number for 1 cannot be found|DataVarNotFound  
+-50|DataVarNotFound|Receiver name for 1 cannot be found
+-50|DataVarNotFound|Receiver phone number for 1 cannot be found
