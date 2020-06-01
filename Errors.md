@@ -27,3 +27,9 @@ Code|Error|Meaning
 38|EmptyValueError|order_id cannot be empty
 14|PackIncorrectStatus|You cannot do this operation on this order. Current status Cancelled pack. Acceptable statuses
 
+### Create Quick Order Response Error Messages
+
+Code|Error|Meaning
+|:----|:----|:---
+-50|Receiver name for 1 cannot be found|DataVarNotFound  
+-50|Receiver phone number for 1 cannot be found|DataVarNotFound  
