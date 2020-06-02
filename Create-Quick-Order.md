@@ -16,8 +16,8 @@ name|**string** optional|Name of user (should be provided if user never schedule
 surname|**string** optional|Surname of user (should be provided if user never scheduled a delivery with this system)
 phone_number|**string** optional|Phone number of user (should be provided if user never scheduled a delivery with this system
 routes|**array**|List of routes
-routes.route_rec_name|**string** optional|The name of receiver (should be provided if not provided on "get_price" service)
-routes.route_rec_phone|**string** optional|The phone number of receiver (should be provided if not provided on "get_price" service)
+routes.rec_name|**string** optional|The name of receiver (should be provided if not provided on "get_price" service)
+routes.rec_phone|**string** optional|The phone number of receiver (should be provided if not provided on "get_price" service)
 snpx_user_email|**integer** optional|1 = will send an email with password to user if this email does not exist in the system, 0 = will not send email|
 snpx_order_email|**integer** optional|1 = will send email about orders, 0 = will not send email|
 snpx_order_not|**integer** optional|1 = will send push notifications to a user if "device_id" will be provided, 0 = will not send notifications|
