@@ -11,10 +11,10 @@ Key|Datatype|Description
 client_id |**string** required|Your client ID
 secret_id|**string** required|Your secret ID
 api_token|**string** required|Token received from get_price request
-email|**string** required|Email of user (will require for name,surname and phone number if user will not found on system)
-name|**string** optional|Name of user (should be provided if user never scheduled a delivery with this system)
-surname|**string** optional|Surname of user (should be provided if user never scheduled a delivery with this system)
-phone_number|**string** optional|Phone number of user (should be provided if user never scheduled a delivery with this system
+email|**string** required|Email of user (For a registered user, the name,surname and phone number is set based on the email id)
+name|**string** optional|Name of user (A guest user has to provide the name)
+surname|**string** optional|Surname of user (A guest user has to provide the surname)
+phone_number|**string** optional|Phone number of user (A guest user has to provide the phone number)
 routes|**array**|List of routes
 routes.rec_name|**string** optional|The name of receiver (should be provided if not provided on "get_price" service)
 routes.rec_phone|**string** optional|The phone number of receiver (should be provided if not provided on "get_price" service)
