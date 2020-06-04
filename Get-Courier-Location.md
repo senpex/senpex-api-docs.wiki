@@ -5,7 +5,7 @@ Gets the details of the courier service and the real time location of the courie
 
 Key|Datatype|Description
 |:--|:--|:--|
-order_id|**string** <br> required|Unique ID of the specific order
+order_id|**integer** <br> required|Unique ID of the specific order
 client_id|**string** <br> required|Your client ID
 secret_id|**string** <br> required|Your secret ID
 
