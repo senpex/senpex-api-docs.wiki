@@ -69,7 +69,7 @@ Route status for any order will be “0” if the order is not yet taken by the 
 |:--| :-------------  |---|
 0|	Order not taken|	Order not taken by the courier
 30|	Order is taken| 	Order is taken by the courier
-40|	Order not taken|	Order is delivered
+40|	Order is delivered|	Order is delivered
 
 
 ### Courier package cancellation reasons
