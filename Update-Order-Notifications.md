@@ -25,10 +25,10 @@ snpx_sms|**integer** optional|Enables sms notifications if value="1" <br>Disable
     "order_id":12343,  
     "client_id":"YOUR_CLIENT_ID",  
     "secret_id":"YOUR_SECRET_ID",  
-    "snpx_instant_not":"1",  
-    "snpx_emails":"1",  
-    "snpx_nots":"1",  
-    "snpx_sms":"1"  
+    "snpx_instant_not":1,  
+    "snpx_emails":1,  
+    "snpx_nots":1,  
+    "snpx_sms":1  
  }  
 ```
 
