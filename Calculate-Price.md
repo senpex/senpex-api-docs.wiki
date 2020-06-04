@@ -125,9 +125,9 @@ expire_mins |**integer**|The expiry time of the api token (in minutes) .
             "routes_json": [
                 {
                     "route_to_text": "San Jose, CA, USA",
-                    "routes.route_desc": "Description of drop off location",
-                    "routes.route_rec_name": "John Albert",
-                    "routes.route_rec_phone": "1650000000",
+                    "route_desc": "Description of drop off location",
+                    "route_rec_name": "John Albert",
+                    "route_rec_phone": "1650000000",
                     "route_to_lat": 37.3382082,
                     "route_to_lng": -121.8863286,
                     "route_distance": 7.49,
