@@ -38,24 +38,24 @@ last_seen_date | **string** |The date of last courier APP usage (UTC TIME)
 
 ### Sample Response:
 ```
- {  
-     "code": "0",  
-     "data": {  
-        "pack_status": "10",  
-        "order_status": "10",  
-        "courier_name": null,  
-        "courier_surname": null,  
-        "courier_phone_number": null,  
-        "last_lng": null,  
-        "last_lat": null,  
-        "last_timezone": null,  
-        "last_location_date": null,  
-        "last_seen_date": null,  
-        "snpx_emails": "0",  
-        "snpx_nots": "0",  
-        "snpx_sms": "0",  
-        "snpx_instant_not": "0",  
-        "instant_not_url": ""  
-     }  
+ {
+    "code": "0",
+    "data": {
+        "pack_status": "40",
+        "order_status": "40",
+        "courier_name": "Courier",
+        "courier_surname": "surname",
+        "courier_phone_number": "3523288423",
+        "last_lng": "-121.9993708000000000000000",
+        "last_lat": "37.354507100000",
+        "last_timezone": "-420",
+        "last_location_date": "2020-06-04 23:45:47",
+        "last_seen_date": "2020-06-04 05:29:04",
+        "snpx_emails": "1",
+        "snpx_nots": "1",
+        "snpx_sms": "0",
+        "snpx_instant_not": "1",
+        "instant_not_url": ""
+    }
 }
 ```
