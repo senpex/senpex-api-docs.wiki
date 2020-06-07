@@ -16,9 +16,9 @@ name|**string** optional|Name of user (A guest user has to provide the name)
 surname|**string** optional|Surname of user (A guest user has to provide the surname)
 phone_number|**string** optional|Phone number of user (A guest user has to provide the phone number)
 routes|**array**|List of routes
-routes.rec_name|**string** optional|The name of receiver (should be provided if not provided on "get_price" service)
-routes.rec_phone|**string** optional|The phone number of receiver (should be provided if not provided on "get_price" service)
-snpx_user_email|**integer** optional|1 = will send an email with password to user if this email does not exist in the system, 0 = will not send email|
+routes.rec_name|**string** optional|The name of receiver (Should be provided if not provided in "get_price" service)
+routes.rec_phone|**string** optional|The phone number of receiver (Should be provided if not provided on "get_price" service)
+snpx_user_email|**integer** optional|1 = will send an email with password to user, if this email id does not exist in the system, 0 = will not send email|
 snpx_order_email|**integer** optional|1 = will send email about orders, 0 = will not send email|
 snpx_order_not|**integer** optional|1 = will send push notifications to a user if "device_id" will be provided, 0 = will not send notifications|
 search_courier|**integer** optional|1 = start searching for a courier just after creating a package, 0 = will not search for courier until "update_order_nots" will not be requested|
@@ -27,16 +27,10 @@ tip_amount|**integer** optional|By default it is 0
 ### Sample Request:  
 ```
  {  
-    "api_token":"h789d5e9b8521a21d0963147a34f9503",  
-    "email":"contact@snpx.com",  
+     "api_token":"apitoken",  
+     "email":"sender@gmail.com",  
      "client_id":"YOUR_CLIENT_ID",  
-     "secret_id":"YOUR_SECRET_ID",  
-     "routes":[  
-        {            
-           "rec_name":"Andreas John",
-           "rec_phone":"12324243"         
-        }
-     ]
+     "secret_id":"YOUR_SECRET_ID"
  }
 ```
 ### Sample Request with Optional parameters
@@ -44,14 +38,14 @@ tip_amount|**integer** optional|By default it is 0
  { 
     "client_id":"YOUR_CLIENT_ID",   
     "secret_id":"YOUR_SECRET_ID",  
-    "api_token":"h789d5e9b8521a21d0963147a34f9503",  
-    "email":"contact@snpx.com",  
-    "name":"Jack",  
-    "surname":"Brown",  
+    "api_token":"apitoken",  
+    "email":"newsender@gmail.com",  
+    "name":"New",  
+    "surname":"Sender",  
     "phone_number":"1231231234",  
      "routes":[  
         {            
-           "rec_name":"Andreas John",
+           "rec_name":"New Receiver",
            "rec_phone":"12324243"         
         }
      ],
