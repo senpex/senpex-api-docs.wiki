@@ -22,7 +22,7 @@ snpx_user_email|**integer** optional|1 = will send an email with password to use
 snpx_order_email|**integer** optional|1 = will send email about orders, 0 = will not send email|
 snpx_order_not|**integer** optional|1 = will send push notifications to a user if "device_id" will be provided, 0 = will not send notifications|
 search_courier|**integer** optional|1 = start searching for a courier just after creating a package, 0 = will not search for courier until "update_order_nots" will not be requested|
-tip_amount|**integer** optional|By default it is 0
+tip_amount|**float** optional|By default it is 0
 
 ### Sample Request:  
 ```
