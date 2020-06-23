@@ -25,14 +25,17 @@ Key|Datatype|Description
 |:--|:--|:--
 code|**string**|It is always 0 for successful cancellation requests.
 inserted_id|**integer**|It is always -1 for successful cancellation requests.
-details|**array**|Empty array for successful cancellation requests
+details||successful cancellation requests
+refund_amount|**float**|Cancellation Refund amount
 
 ### Sample Response:
 ```
 {  
      "code": "0",  
      "inserted_id": -1,  
-     "details": []  
+     "details": {  
+          "refund_amount":21.95   
+      }
 }
 ```
 
