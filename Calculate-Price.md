@@ -22,8 +22,8 @@ promo_code|**string** <br> optional| Promo code if available
 routes	|**array**<br>required	|
 routes.route_to_text|**string**<br>required|Address of drop-off location
 routes.route_desc|**string**<br>optional|Description of drop-off location
-routes.route_rec_name|**string**<br>optional|The name of Receiver at the drop-off address (can be empty, but in Order Creation process it is required.)
-routes.route_rec_phone	|**string**<br>optional	|Receiver phone number(can be empty but in Order Creation process it is required.)
+routes.rec_name|**string**<br>optional|The name of Receiver at the drop-off address (can be empty, but in Order Creation process it is required.)
+routes.rec_phone	|**string**<br>optional	|Receiver phone number(can be empty but in Order Creation process it is required.)
 
 ### Sample Request:  
 ```
@@ -43,8 +43,8 @@ routes.route_rec_phone	|**string**<br>optional	|Receiver phone number(can be emp
          {      
                 "route_to_text": "San Jose, CA, USA",  
                 "route_desc":"Description of drop off location",  
-                "route_rec_name": "John Albert",  
-                "route_rec_phone":"1650000000"  
+                "rec_name": "John Albert",  
+                "rec_phone":"1650000000"  
            }  
       ]  
 
