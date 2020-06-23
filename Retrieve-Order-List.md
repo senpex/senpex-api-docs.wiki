@@ -8,7 +8,7 @@ Key|Datatype|Description
 client_id|**string** required|Your client ID
 secret_id|**string** required|Your secret ID
 search_array|**array** optional| Filter order list based on order_id(p.id),order_name(send_name) or pickup address (pack_from_text)
-start|**integer** optional|Returns the first 50 list of Orders from the number mentioned here
+start|**integer** optional|Returns the next 12 list of Orders from the number mentioned here
 
 ### Sample Request:                                                    
 ```
