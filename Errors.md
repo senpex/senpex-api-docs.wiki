@@ -26,4 +26,5 @@ Code|Error|Meaning
 -50|DataVarNotFound|Receiver phone number for 1 cannot be found
 -1282|DataNotJson| Request body is not in JSON format
 -1126|WrongOrderName|alphabetical and numerical symbols accepted
+-23123|PriceNotFound|Price information not found
 -10000|GoogleAPICannotFindAddress|Google API cannot find required address
