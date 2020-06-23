@@ -24,3 +24,5 @@ Code|Error|Meaning
 14|PackIncorrectStatus|You cannot do this operation on this order. Current status Cancelled pack. Acceptable statuses
 -50|DataVarNotFound|Receiver name for 1 cannot be found
 -50|DataVarNotFound|Receiver phone number for 1 cannot be found
+-1282|DataNotJson| Request body is not in JSON format
+-10000|GoogleAPICannotFindAddress|Google API cannot find required address
