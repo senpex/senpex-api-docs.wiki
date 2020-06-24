@@ -13,7 +13,7 @@ Code|Error|Meaning
 64|ApiTokenNotYours|This token is not belongs to you
 65|ApiTokenPriceExpired|This price is expired
 66|ApiThisOrderAlreadyPaid|This order is already paid
-67|RouteCountError|Routes count should be between [min] and [max] . You provided [count]
+67|RouteCountError|Routes count should be between 1 and 5. You provided 0
 68|ScheduleDateLow|Schedule date cannot be less than current date
 69|ApiNotApprovedByAdmin|This API has not been approved by Senpex. Please, contact the Senpex support team.
 70|ApiNotApprovedByOwner|You should enable you API on your “API Configuration” panel
