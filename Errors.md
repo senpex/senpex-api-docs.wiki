@@ -2,6 +2,7 @@ Each REST API request results in giving error information:
 
 Code|Error|Meaning
 |:----|:----|:---
+28|StripeError|Unable to perform operation. Message: This value must be greater than or equal to 1.
 38|EmptyValueError|(parameter) cannot be empty, eg: order name cannot be empty
 35|MileError| Maximum 300 miles accepted
 58|NoCreditCard|You don’t have linked credit card
