@@ -19,6 +19,7 @@ Code|Error|Meaning
 69|ApiNotApprovedByAdmin|This API has not been approved by Senpex. Please, contact the Senpex support team.
 70|ApiNotApprovedByOwner|You should enable you API on your “API Configuration” panel
 71|APIPaymentDetailsNotFound|Your should assign your credit card to be able to use API
+73|WrongEmailFormat|Please enter email in correct format
 13|PackNotFound|You don't have access to this order, or it was canceled.
 5|NotNumberValueError|order_id should be numeric
 14|PackIncorrectStatus|You cannot do this operation on this order. Current status Cancelled pack. Acceptable statuses
