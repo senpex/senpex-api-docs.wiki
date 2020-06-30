@@ -29,5 +29,6 @@ Code|Error|Meaning
 -1081|NotCorrespondingTransportForSize| Not corresponding transport_id for current pack_size. Allowed transports(1)
 -1282|DataNotJson| Request body is not in JSON format
 -1126|WrongOrderName|alphabetical and numerical symbols accepted
+-3250|OrderNotExists|Order ID is not exist
 -23123|PriceNotFound|Price information not found
 -10000|GoogleAPICannotFindAddress|Google API cannot find required address
