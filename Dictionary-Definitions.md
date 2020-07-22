@@ -78,7 +78,8 @@ A courier can be cancelled anytime. This list shows the available reason for can
 ID|	Reason|	Definition|
 |:--| :-------------  |---|
 1|	Personal Problems|	Courier cancelled due to personal problems.
-
+2|	Car Problems|	Courier cancelled due to car problems.
+3|	Other issues|	Courier cancelled due to other issues.
 
 ### Order Sender report status
 Order Sender can report following types of status on the order. 
