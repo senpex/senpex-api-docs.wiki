@@ -15,6 +15,7 @@ email|**string** required|Email of user (For a registered user, the name,surname
 name|**string** optional|Name of user (A guest user has to provide the name)
 surname|**string** optional|Surname of user (A guest user has to provide the surname)
 phone_number|**string** optional|Phone number of user (A guest user has to provide the phone number)
+desc_text|**string** required| Any delivery notes
 routes|**array**|List of routes
 routes.rec_name|**string** optional|The name of receiver (Should be provided if not provided in "get_price" service)
 routes.rec_phone|**string** optional|The phone number of receiver (Should be provided if not provided on "get_price" service)
@@ -23,7 +24,7 @@ snpx_order_email|**integer** optional|1 = will send email about orders, 0 = will
 snpx_order_not|**integer** optional|1 = will send push notifications to a user if "device_id" will be provided, 0 = will not send notifications|
 search_courier|**integer** optional|1 = start searching for a courier just after creating a package, 0 = will not search for courier until "update_order_nots" will not be requested|
 tip_amount|**float** optional|By default it is 0
-desc_text|**string** required| Any delivery notes
+
 
 ### Sample Request:  
 ```
