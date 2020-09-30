@@ -15,7 +15,7 @@ email|**string** required|Email of user (For a registered user, the name,surname
 name|**string** optional|Name of user (A guest user has to provide the name)
 surname|**string** optional|Surname of user (A guest user has to provide the surname)
 phone_number|**string** optional|Phone number of user (A guest user has to provide the phone number)
-desc_text|**string** required| Any delivery notes
+order_desc|**string** required| Any delivery notes
 routes|**array**|List of routes
 routes.rec_name|**string** optional|The name of receiver (Should be provided if not provided in "get_price" service)
 routes.rec_phone|**string** optional|The phone number of receiver (Should be provided if not provided on "get_price" service)
