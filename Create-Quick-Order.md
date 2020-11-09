@@ -11,7 +11,7 @@ Key|Datatype|Description
 client_id |**string** required|Your client ID
 secret_id|**string** required|Your secret ID
 api_token|**string** required|Token received from get_price request
-email|**string** required|Email of API account owner. This field determines the name account holder(customer) and predefined pricing options  
+email|**string** required|Email of API account owner. This field determines the name of sender(partner) and predefined pricing options  
 name|**string** optional|Name of user (A guest user has to provide the name)
 surname|**string** optional|Surname of user (A guest user has to provide the surname)
 phone_number|**string** optional|Phone number of user (A guest user has to provide the phone number)
