@@ -20,13 +20,13 @@ email	|**string**<br>optional	|Email which is used at registration in Senpex API
 show_one_price	|**integer**<br>optional|1 or 0 (1 = only one price , 0 = both prices), Will show only Scheduled delivery price if schedule_date is provided , otherwise it will show Urgent Delivery price
 promo_code|**string** <br> optional| Promo code if available
 route_desc|**string**<br>required|Usually this field used to pass "apartment number", but also additional notes from customer  
-rec_name"|**string**<br>required|Harvey Epshtein  
+rec_name"|**string**<br>required|John Conor 
 rec_phone"|**integer**<br>required|6501231234 
 routes	|**array**<br>required	|
 routes.route_to_text|**string**<br>required|Address of drop-off location
 routes.route_desc|**string**<br>optional|Description of drop-off location
 routes.rec_name|**string**<br>optional|The name of Receiver at the drop-off address (can be empty, but in Order Creation process it is required.)
-routes.rec_phone	|**string**<br>optional	|Receiver phone number(can be empty but in Order Creation process it is required.)
+routes.rec_phone|**string**<br>optional	|Receiver phone number(can be empty but in Order Creation process it is required.)
 
 ### Sample Request:  
 ```
