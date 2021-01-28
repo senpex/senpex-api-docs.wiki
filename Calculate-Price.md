@@ -16,9 +16,12 @@ item_value|**integer**<br>required|Estimated cost of your package
 pack_size_id|**integer**<br>required|See all available [Package size types](https://github.com/senpex/senpex-api-docs/wiki/Dictionary-Definitions#Package-size-types)
 taken_asap	|**integer**<br>optional|If package has to be delivered urgently, value should be 1 else it is considered as a scheduled delivery and "schedule_date" parameter should also be provided 
 schedule_date	|**string**<br>optional|Should be provided in UTC format, if "taken_asap" = 0
-email	|**string**<br>optional	|Email of user. Will give information about user if its a registered user or not
+email	|**string**<br>optional	|Email which is used at registration in Senpex API Dashboard.
 show_one_price	|**integer**<br>optional|1 or 0 (1 = only one price , 0 = both prices), Will show only Scheduled delivery price if schedule_date is provided , otherwise it will show Urgent Delivery price
 promo_code|**string** <br> optional| Promo code if available
+route_desc|**string**<br>required|Usually this field used to pass "apartment number", but also additional notes from customer  
+rec_name"|**string**<br>required|Harvey Epshtein  
+rec_phone"|**integer**<br>required|6501231234 
 routes	|**array**<br>required	|
 routes.route_to_text|**string**<br>required|Address of drop-off location
 routes.route_desc|**string**<br>optional|Description of drop-off location
